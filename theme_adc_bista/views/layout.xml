@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="layout_back_to_top" inherit_id="website.layout" name="ADC Back to Top" active="True">
+        <xpath expr="//div[@id='wrapwrap']" position="inside">
+            <button type="button" class="s_adc_back_to_top o_not_editable" aria-label="Back to top" data-oe-protected="true">
+                <img src="/theme_adc_bista/static/src/img/icons/back-to-top.svg"
+                     alt="" width="48" height="48" loading="lazy"/>
+            </button>
+        </xpath>
+    </template>
+</odoo>

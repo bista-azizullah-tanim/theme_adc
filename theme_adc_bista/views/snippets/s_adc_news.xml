@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ADC News dynamic blog-post snippet -->
+    <template id="s_adc_news" name="ADC News and Events">
+        <t t-set="adc_snippet_filter_id"
+           t-value="request.env.ref('website_blog.dynamic_filter_latest_blog_posts').id"/>
+        <t t-set="adc_snippet_template_key"
+           t-value="'theme_adc_bista.dynamic_filter_template_blog_post_adc_news'"/>
+        <t t-set="snippet_name" t-value="'s_blog_posts'"/>
+        <t t-set="main_page_url" t-value="'/blog'"/>
+        <t t-set="snippet_classes"
+           t-value="'s_dynamic_snippet_blog_posts s_adc_news s_adc_section o_cc o_cc2 o_colored_level s_blog_post_adc_news'"/>
+        <t t-set="container_classes" t-value="'s_adc_container'"/>
+        <t t-set="content_classes" t-value="'overflow-hidden'"/>
+        <t t-set="custom_template_data"
+           t-valuef='{"blog_posts_post_teaser_active": true, "blog_posts_post_author_active": false, "blog_posts_post_date_active": false, "blog_posts_post_category_active": false}'/>
+        <section t-att-data-snippet="snippet_name"
+            t-att-data-filter-id="adc_snippet_filter_id"
+            t-att-data-template-key="adc_snippet_template_key"
+            data-number-of-records="4"
+            data-filter-by-blog-id="-1"
+            t-att-data-custom-template-data="custom_template_data or '{}'"
+            t-attf-class="#{snippet_name} #{snippet_classes} s_dynamic o_dynamic_snippet_empty pt64 pb64">
+            <div t-attf-class="s_dynamic_snippet_container {{container_classes or 'container'}}">
+                <div class="row s_nb_column_fixed">
+                    <section class="s_dynamic_snippet_holder d-none px-4 placeholder-glow">
+                        <div class="row">
+                            <span class="placeholder col-3 rounded"/>
+                            <span class="placeholder col-2 offset-7 rounded"/>
+                            <span class="placeholder mt-3 col-6 rounded"/>
+                        </div>
+                        <div class="row mt-4">
+                            <span class="placeholder col-12 rounded" style="height: 250px;"/>
+                        </div>
+                    </section>
+                    <section t-attf-class="justify-content-between d-flex s_dynamic_snippet_title oe_unremovable oe_unmovable flex-column flex-md-row mb-lg-0 pb-3 pb-md-0 s_col_no_resize">
+                        <div>
+                            <h2 class="h3 s_adc_news__heading">News &amp; Events</h2>
+                            <p class="lead">Check out what's new in our company !</p>
+                        </div>
+                        <div t-if="main_page_url">
+                            <a title="See All" t-att-href="main_page_url">See all<span class="fa fa-long-arrow-right ms-2"/></a>
+                        </div>
+                    </section>
+                    <section t-attf-class="s_dynamic_snippet_content oe_unremovable oe_unmovable o_not_editable col s_col_no_resize #{content_classes}">
+                        <div class="css_non_editable_mode_hidden">
+                            <div class="missing_option_warning alert alert-info fade show d-none d-print-none rounded-0">
+                                Your Dynamic Snippet will be displayed here... This message is displayed because you did not provide enough options to retrieve its content.<br/>
+                            </div>
+                        </div>
+                        <div class="dynamic_snippet_template"/>
+                    </section>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- Live render template (blog.post records) -->
+    <template id="dynamic_filter_template_blog_post_adc_news" name="ADC News Cards">
+        <div t-foreach="records" t-as="data"
+             class="s_blog_posts_post w-100"
+             data-number-of-elements="4"
+             data-number-of-elements-sm="1"
+             data-extra-classes="s_adc_news__track g-0 flex-nowrap"
+             data-column-classes="s_adc_news_card__col flex-shrink-0"
+             data-extra-snippet-classes="s_adc_news s_adc_section o_cc o_cc2 o_colored_level"
+             data-content-classes="overflow-hidden">
+            <t t-set="record" t-value="data['_record']"/>
+            <article class="s_adc_news_card h-100">
+                <a t-att-href="data['call_to_action_url']"
+                   t-att-title="'Read ' + data['name']"
+                   class="text-reset text-decoration-none h-100 d-flex flex-column">
+                    <div class="s_adc_news_card__cover o_not_editable ratio ratio-4x3 overflow-hidden">
+                        <t t-call="website.record_cover">
+                            <t t-set="_record" t-value="record"/>
+                            <t t-set="additionnal_classes" t-value="'position-absolute w-100 h-100 bg-600 o_snippet_not_selectable'"/>
+                        </t>
+                    </div>
+                    <div class="s_adc_news_card__body">
+                        <div t-if="is_sample" class="h6 o_ribbon_right bg-primary text-uppercase">Sample</div>
+                        <h3 class="s_adc_news_card__title" t-field="record.name"/>
+                        <t t-call="website_blog.s_dynamic_snippet_template_date">
+                            <t t-set="date_custom_class" t-value="'s_adc_news_card__date small'"/>
+                        </t>
+                        <t t-call="website_blog.s_dynamic_snippet_template_teaser">
+                            <t t-set="teaser_custom_class" t-value="'s_adc_news_card__text'"/>
+                        </t>
+                        <span class="s_adc_link_arrow mt-auto">
+                            READ MORE
+                            <img src="/theme_adc_bista/static/src/img/icons/arrow-right.svg" alt="" class="s_adc_link_arrow__icon" width="25" height="14" aria-hidden="true"/>
+                        </span>
+                    </div>
+                </a>
+            </article>
+        </div>
+    </template>
+
+    <!-- Register in Blogs block -->
+    <template id="adc_news_snippet_blogs" inherit_id="website_blog.website_blog">
+        <xpath expr="//t[@t-snippet='website_blog.s_blog_posts_single_badge']" position="after">
+            <t t-snippet="theme_adc_bista.s_adc_news" string="ADC News &amp; Events" group="blogs"
+               t-thumbnail="/theme_adc_bista/static/src/img/snippets/s_adc_news.svg"/>
+        </xpath>
+    </template>
+</odoo>

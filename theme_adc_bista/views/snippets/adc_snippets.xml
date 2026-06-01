@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Snippet 1: Hero carousel -->
+    <template id="s_adc_hero_carousel" name="ADC Hero Carousel">
+        <section class="s_adc_hero_carousel o_cc o_cc3 o_colored_level pt0 pb0"
+                 data-snippet="s_adc_hero_carousel" data-name="ADC Hero Carousel"
+                 aria-label="Featured products">
+            <div class="s_adc_hero__viewport s_adc_container">
+                <div class="s_adc_hero__slide is-active" data-slide="0">
+                    <div class="s_adc_hero__content">
+                        <div class="s_adc_hero__text oe_structure">
+                            <h1 class="s_adc_hero__title">ConTour™<span class="s_adc_hero__title_accent">Winches</span></h1>
+                            <p class="s_adc_hero__desc">ADC ConTour Winches are spotline winches that provide professional grade theatrical automation controlled by the protocol of your choice, at prices never before seen.</p>
+                            <a href="#" class="s_adc_btn_quote">Request a Quote</a>
+                        </div>
+                        <div class="s_adc_hero__media">
+                            <img src="/theme_adc_bista/static/src/img/hero/hero-winch.jpg" alt="ADC ConTour Winch on track" width="560" height="400" loading="eager"/>
+                        </div>
+                    </div>
+                </div>
+                <div class="s_adc_hero__slide" data-slide="1" aria-hidden="true">
+                    <div class="s_adc_hero__content">
+                        <div class="s_adc_hero__text oe_structure">
+                            <h2 class="s_adc_hero__title">Silent Steel<span class="s_adc_hero__title_accent">Track Systems</span></h2>
+                            <p class="s_adc_hero__desc">Premium rigging track engineered for strength, safety, and reliability in professional entertainment and industrial applications.</p>
+                            <a href="#" class="s_adc_btn_quote">Request a Quote</a>
+                        </div>
+                        <div class="s_adc_hero__media">
+                            <img src="/theme_adc_bista/static/src/img/hero/hero-track.jpg" alt="ADC track system" width="560" height="400" loading="lazy"/>
+                        </div>
+                    </div>
+                </div>
+                <div class="s_adc_hero__slide" data-slide="2" aria-hidden="true">
+                    <div class="s_adc_hero__content">
+                        <div class="s_adc_hero__text oe_structure">
+                            <h2 class="s_adc_hero__title">Professional<span class="s_adc_hero__title_accent">Machines</span></h2>
+                            <p class="s_adc_hero__desc">Motors, hoists, and automation hardware built for demanding stage and venue environments.</p>
+                            <a href="#" class="s_adc_btn_quote">Request a Quote</a>
+                        </div>
+                        <div class="s_adc_hero__media">
+                            <img src="/theme_adc_bista/static/src/img/hero/hero-machines.jpg" alt="ADC machines" width="560" height="400" loading="lazy"/>
+                        </div>
+                    </div>
+                </div>
+                <div class="s_adc_hero__slide" data-slide="3" aria-hidden="true">
+                    <div class="s_adc_hero__content">
+                        <div class="s_adc_hero__text oe_structure">
+                            <h2 class="s_adc_hero__title">Smart<span class="s_adc_hero__title_accent">Control</span></h2>
+                            <p class="s_adc_hero__desc">Precision control for every advantage — protocol-flexible automation for modern venues.</p>
+                            <a href="#" class="s_adc_btn_quote">Request a Quote</a>
+                        </div>
+                        <div class="s_adc_hero__media">
+                            <img src="/theme_adc_bista/static/src/img/hero/hero-control.jpg" alt="ADC control systems" width="560" height="400" loading="lazy"/>
+                        </div>
+                    </div>
+                </div>
+                <div class="s_adc_hero__slide" data-slide="4" aria-hidden="true">
+                    <div class="s_adc_hero__content">
+                        <div class="s_adc_hero__text oe_structure">
+                            <h2 class="s_adc_hero__title">Hardware &amp;<span class="s_adc_hero__title_accent">Accessories</span></h2>
+                            <p class="s_adc_hero__desc">Reliable rigging for any challenge — complete your installation with ADC hardware and expert support.</p>
+                            <a href="#" class="s_adc_btn_quote">Request a Quote</a>
+                        </div>
+                        <div class="s_adc_hero__media">
+                            <img src="/theme_adc_bista/static/src/img/hero/hero-hardware.jpg" alt="ADC hardware and accessories" width="560" height="400" loading="lazy"/>
+                        </div>
+                    </div>
+                </div>
+                <button type="button" class="s_adc_hero__arrow s_adc_hero__arrow--prev" aria-label="Previous slide">
+                    <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15 6l-6 6 6 6"/></svg>
+                </button>
+                <button type="button" class="s_adc_hero__arrow s_adc_hero__arrow--next" aria-label="Next slide">
+                    <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 6l6 6-6 6"/></svg>
+                </button>
+                <div class="s_adc_hero__dots" role="tablist" aria-label="Carousel pagination">
+                    <button type="button" class="s_adc_hero__dot is-active" role="tab" aria-selected="true" aria-label="Slide 1"/>
+                    <button type="button" class="s_adc_hero__dot" role="tab" aria-selected="false" aria-label="Slide 2"/>
+                    <button type="button" class="s_adc_hero__dot" role="tab" aria-selected="false" aria-label="Slide 3"/>
+                    <button type="button" class="s_adc_hero__dot" role="tab" aria-selected="false" aria-label="Slide 4"/>
+                    <button type="button" class="s_adc_hero__dot" role="tab" aria-selected="false" aria-label="Slide 5"/>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- Snippet 2: Categories + Featured -->
+    <template id="s_adc_categories_featured" name="ADC Categories and Featured">
+        <section class="s_adc_categories_featured o_cc o_cc1 o_colored_level pt0 pb0"
+                 data-snippet="s_adc_categories_featured" data-name="ADC Categories and Featured">
+            <div class="s_adc_categories s_adc_section">
+                <div class="s_adc_container">
+                    <h2 class="visually-hidden">Product categories</h2>
+                    <div class="s_adc_categories__grid">
+                        <article class="s_adc_category_card" tabindex="0">
+                            <div class="s_adc_category_card__icon">
+                                <img src="/theme_adc_bista/static/src/img/icons/icon-track.svg" alt="" width="30" height="30"/>
+                            </div>
+                            <div class="s_adc_category_card__divider" aria-hidden="true">
+                                <span class="s_adc_category_card__divider_red"/>
+                                <span class="s_adc_category_card__divider_gray"/>
+                            </div>
+                            <h3 class="s_adc_category_card__title oe_structure">TRACK</h3>
+                            <p class="s_adc_category_card__desc oe_structure">Engineered for maximum performance.</p>
+                            <a href="#" class="s_adc_link_arrow s_adc_link_arrow--cat oe_structure">VIEW MORE <img src="/theme_adc_bista/static/src/img/icons/arrow-right.svg" alt="" class="s_adc_link_arrow__icon" width="25" height="14" aria-hidden="true"/></a>
+                        </article>
+                        <article class="s_adc_category_card" tabindex="0">
+                            <div class="s_adc_category_card__icon">
+                                <img src="/theme_adc_bista/static/src/img/icons/icon-machines.svg" alt="" width="30" height="30"/>
+                            </div>
+                            <div class="s_adc_category_card__divider" aria-hidden="true">
+                                <span class="s_adc_category_card__divider_red"/>
+                                <span class="s_adc_category_card__divider_gray"/>
+                            </div>
+                            <h3 class="s_adc_category_card__title oe_structure">MACHINES</h3>
+                            <p class="s_adc_category_card__desc oe_structure">Powerful machines built to win.</p>
+                            <a href="#" class="s_adc_link_arrow s_adc_link_arrow--cat oe_structure">VIEW MORE <img src="/theme_adc_bista/static/src/img/icons/arrow-right.svg" alt="" class="s_adc_link_arrow__icon" width="25" height="14" aria-hidden="true"/></a>
+                        </article>
+                        <article class="s_adc_category_card" tabindex="0">
+                            <div class="s_adc_category_card__icon">
+                                <img src="/theme_adc_bista/static/src/img/icons/icon-control.svg" alt="" width="30" height="30"/>
+                            </div>
+                            <div class="s_adc_category_card__divider" aria-hidden="true">
+                                <span class="s_adc_category_card__divider_red"/>
+                                <span class="s_adc_category_card__divider_gray"/>
+                            </div>
+                            <h3 class="s_adc_category_card__title oe_structure">CONTROL</h3>
+                            <p class="s_adc_category_card__desc oe_structure">Precision control for every advantage.</p>
+                            <a href="#" class="s_adc_link_arrow s_adc_link_arrow--cat oe_structure">VIEW MORE <img src="/theme_adc_bista/static/src/img/icons/arrow-right.svg" alt="" class="s_adc_link_arrow__icon" width="25" height="14" aria-hidden="true"/></a>
+                        </article>
+                        <article class="s_adc_category_card" tabindex="0">
+                            <div class="s_adc_category_card__icon">
+                                <img src="/theme_adc_bista/static/src/img/icons/icon-hardware.svg" alt="" width="30" height="30"/>
+                            </div>
+                            <div class="s_adc_category_card__divider" aria-hidden="true">
+                                <span class="s_adc_category_card__divider_red"/>
+                                <span class="s_adc_category_card__divider_gray"/>
+                            </div>
+                            <h3 class="s_adc_category_card__title s_adc_category_card__title--mixed oe_structure">Hardware &amp; Accessories</h3>
+                            <p class="s_adc_category_card__desc oe_structure">Reliable rigging for any challenge.</p>
+                            <a href="#" class="s_adc_link_arrow s_adc_link_arrow--cat oe_structure">VIEW MORE <img src="/theme_adc_bista/static/src/img/icons/arrow-right.svg" alt="" class="s_adc_link_arrow__icon" width="25" height="14" aria-hidden="true"/></a>
+                        </article>
+                    </div>
+                </div>
+            </div>
+            <div class="s_adc_featured s_adc_section">
+                <div class="s_adc_container">
+                    <div class="s_adc_featured__banner"
+                         style="background-image: url('/theme_adc_bista/static/src/img/featured/featured-automation.jpg');">
+                        <div class="s_adc_featured__overlay" aria-hidden="true"/>
+                        <div class="s_adc_featured__content oe_structure">
+                            <p class="s_adc_featured__label">FEATURED STORY</p>
+                            <h2 class="s_adc_featured__title">Machines &amp;<br/>Automation</h2>
+                            <a href="#" class="s_adc_btn_ghost">READ THE STORY</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- Snippet 4: Brand cards -->
+    <template id="s_adc_brands" name="ADC Brand Cards">
+        <section class="s_adc_brands s_adc_section o_cc o_cc1 o_colored_level"
+                 data-snippet="s_adc_brands" data-name="ADC Brand Cards"
+                 aria-labelledby="s_adc_brands_heading">
+            <div class="s_adc_container">
+                <h2 id="s_adc_brands_heading" class="visually-hidden">Our brands</h2>
+                <div class="s_adc_brands__grid">
+                    <article class="s_adc_brand_card">
+                        <div class="s_adc_brand_card__logo">
+                            <img src="/theme_adc_bista/static/src/img/brands/logo-adc.png" alt="ADC" width="60" height="33" loading="lazy"/>
+                        </div>
+                        <div class="s_adc_brand_card__content oe_structure">
+                            <h3 class="s_adc_brand_card__title">ABOUT ADC</h3>
+                            <p class="s_adc_brand_card__desc">Learn more about our mission and values.</p>
+                            <a href="#" class="s_adc_link_arrow">LEARN MORE <img src="/theme_adc_bista/static/src/img/icons/arrow-right.svg" alt="" class="s_adc_link_arrow__icon" width="25" height="14" aria-hidden="true"/></a>
+                        </div>
+                    </article>
+                    <article class="s_adc_brand_card">
+                        <div class="s_adc_brand_card__logo">
+                            <img src="/theme_adc_bista/static/src/img/brands/logo-rose-brand.png" alt="Rose Brand" width="42" height="35" loading="lazy"/>
+                        </div>
+                        <div class="s_adc_brand_card__content oe_structure">
+                            <h3 class="s_adc_brand_card__title">ABOUT ROSE BRAND</h3>
+                            <p class="s_adc_brand_card__desc">Built on legacy. Driven by innovation.</p>
+                            <a href="#" class="s_adc_link_arrow">LEARN MORE <img src="/theme_adc_bista/static/src/img/icons/arrow-right.svg" alt="" class="s_adc_link_arrow__icon" width="25" height="14" aria-hidden="true"/></a>
+                        </div>
+                    </article>
+                    <article class="s_adc_brand_card">
+                        <div class="s_adc_brand_card__logo">
+                            <img src="/theme_adc_bista/static/src/img/brands/logo-swag-decor.png" alt="Swag Décor" width="60" height="25" loading="lazy"/>
+                        </div>
+                        <div class="s_adc_brand_card__content oe_structure">
+                            <h3 class="s_adc_brand_card__title">ABOUT SWAG DÉCOR</h3>
+                            <p class="s_adc_brand_card__desc">Customer decor that stants out.</p>
+                            <a href="#" class="s_adc_link_arrow">LEARN MORE <img src="/theme_adc_bista/static/src/img/icons/arrow-right.svg" alt="" class="s_adc_link_arrow__icon" width="25" height="14" aria-hidden="true"/></a>
+                        </div>
+                    </article>
+                    <article class="s_adc_brand_card">
+                        <div class="s_adc_brand_card__logo">
+                            <img src="/theme_adc_bista/static/src/img/brands/logo-contact-us.png" alt="Contact us" width="60" height="57" loading="lazy"/>
+                        </div>
+                        <div class="s_adc_brand_card__content oe_structure">
+                            <h3 class="s_adc_brand_card__title">CONTACT US</h3>
+                            <p class="s_adc_brand_card__desc">Have questions? We're here to help.</p>
+                            <a href="#" class="s_adc_link_arrow">GET IN TOUCH <img src="/theme_adc_bista/static/src/img/icons/arrow-right.svg" alt="" class="s_adc_link_arrow__icon" width="25" height="14" aria-hidden="true"/></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- Snippet group + registration -->
+    <template id="snippet_group_adc" inherit_id="website.snippets" priority="15">
+        <xpath expr="//snippets[@id='snippet_groups']" position="inside">
+            <t snippet-group="adc" t-snippet="website.s_snippet_group" string="ADC Tracks"
+               t-thumbnail="/theme_adc_bista/static/src/img/snippets/adc_group.svg"/>
+        </xpath>
+    </template>
+
+    <template id="adc_snippets_insert" inherit_id="website.snippets" priority="16">
+        <xpath expr="//snippets[@id='snippet_structure']/*[1]" position="before">
+            <t t-snippet="theme_adc_bista.s_adc_hero_carousel" string="ADC Hero Carousel" group="adc"
+               t-thumbnail="/theme_adc_bista/static/src/img/snippets/s_adc_hero_carousel.svg"/>
+            <t t-snippet="theme_adc_bista.s_adc_categories_featured" string="ADC Categories &amp; Featured" group="adc"
+               t-thumbnail="/theme_adc_bista/static/src/img/snippets/s_adc_categories_featured.svg"/>
+            <t t-snippet="theme_adc_bista.s_adc_brands" string="ADC Brand Cards" group="adc"
+               t-thumbnail="/theme_adc_bista/static/src/img/snippets/s_adc_brands.svg"/>
+        </xpath>
+    </template>
+</odoo>
